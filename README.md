@@ -1,9 +1,18 @@
-# Unzip
+# Mi Turno – prototipo Android
 
-**Upload a full codebase to GitHub from your phone without losing its folder structure.** GitHub mobile can't upload a folder tree, so Unzip lets you upload one ZIP instead. Almost any AI can make the ZIP for you, including ChatGPT and Claude apps.
+Proyecto inicial Android nativo (Kotlin + Jetpack Compose) para probar ciclos 9x3, 8x4 y 10x5.
 
-1. Tap **Use this template** → **Create a new repository**.
-2. Upload one `.zip` file to the new repository.
-3. Done. Unzip runs automatically. If it pauses, open **Actions → Unzip** and follow the GitHub sign-in.
+## Incluye
+- Calendario mensual con cálculo de trabajo y descanso.
+- Selección de turnos 9x3, 8x4 y 10x5.
+- Secciones iniciales de perfil y amigos.
 
-Delete `.github/workflows/unzip.yml` when you're done, or leave it there. Upload another ZIP later and Unzip will replace the repository with the new version.
+## Compilar el APK desde GitHub
+1. Sube el contenido de esta carpeta a un repositorio de GitHub.
+2. Abre la pestaña **Actions** del repositorio.
+3. Selecciona **Build Mi Turno APK** y pulsa **Run workflow**, o espera a que termine la compilación automática tras subir los archivos.
+4. Abre la ejecución terminada y descarga el artefacto **MiTurno-debug-apk**.
+5. Descomprime el artefacto en el teléfono e instala `app-debug.apk`.
+
+## Importante
+Este es un prototipo de interfaz y cálculo local. Todavía no tiene cuentas reales, sincronización entre usuarios, solicitudes de amistad, reglas de privacidad ni notificaciones push. Esas funciones requieren configurar un proyecto Firebase y añadir su configuración segura antes de distribuir la aplicación.
